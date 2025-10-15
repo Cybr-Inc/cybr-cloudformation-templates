@@ -5,6 +5,6 @@ Resources:
   ExampleS3Bucket:
     Type: AWS::S3::Bucket
     Properties:
-    BucketName: "this-is-an-example-s3-bucket"
-    VersioningConfiguration:
-      Status: Enabled
+      BucketName: "this-is-an-example-s3-bucket"
+      VersioningConfiguration:
+        Status: Enabled
